@@ -66,11 +66,12 @@ doi = {10.18738/T8/0LQVXW},
 url = {https://doi.org/10.18738/T8/0LQVXW}
 }
 
-@article{anonymous2026mic,
-title={Benchmarking automated MIC detection: the AI-ready space biology SEM dataset and advanced detection methods},
-author={Akter Tani, Tanzina and Amber Dowell Busboom and McLean, Robert and Tešić, Jelena},
-journal={npj Microgravity},
-year={2026}
-doi={https://doi.org/10.1038/s41526-026-00652-7}
+@article{akter2026benchmarking,
+  title={Benchmarking automated MIC detection: the AI-ready space biology SEM dataset and advanced detection methods},
+  author={Akter Tani, Tanzina and Busboom, Amber D and McLean, Robert JC and Tešić, Jelena},
+  journal={npj Microgravity},
+  year={2026},
+  publisher={Nature Publishing Group UK, London},
+  doi={https://doi.org/10.1038/s41526-026-00652-7}
 }
 
